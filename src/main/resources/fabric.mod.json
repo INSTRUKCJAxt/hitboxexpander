@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "hitboxexpander",
+  "version": "${version}",
+  "name": "Hitbox Expander",
+  "description": "Powiększa hitboxy innych graczy 2x (tylko do trafiania).",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.hitboxexpander.HitboxExpanderClient"]
+  },
+  "mixins": [
+    { "config": "hitboxexpander.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
